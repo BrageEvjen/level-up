@@ -106,14 +106,12 @@ section{padding:96px 0}
 
 /* themes */
 .themes{background:var(--bg2);border-block:1px solid var(--line)}
-.tgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:52px}
+.tgrid{display:grid;grid-template-columns:repeat(2,minmax(0,340px));justify-content:center;gap:56px;margin-top:52px}
 .theme{display:flex;flex-direction:column;align-items:center;text-align:center}
 .theme .phone{width:min(270px,70vw)}
 .theme h3{font-size:22px;margin-top:26px}
 .theme .lvl{display:inline-block;margin-top:10px;padding:5px 12px;border-radius:999px;font-weight:600;font-size:14px;border:1px solid var(--line2);color:var(--dim)}
 .theme p{color:var(--mute);margin-top:10px;max-width:22em;font-size:16px}
-.t-pixel .phone{box-shadow:0 0 0 1px #303832,0 50px 90px -30px #000,0 0 80px -30px rgb(127 155 255 / .35)}
-.t-med .phone{box-shadow:0 0 0 1px #303832,0 50px 90px -30px #000,0 0 80px -30px rgb(201 162 74 / .35)}
 .t-realm .phone{box-shadow:0 0 0 1px #303832,0 50px 90px -30px #000,0 0 80px -30px rgb(242 193 78 / .35)}
 
 /* pricing */
@@ -180,7 +178,7 @@ footer a:hover{color:var(--ink)}
   .feat.flip .shot{order:0}
   .learn{grid-template-columns:1fr;padding:30px 24px}
   section{padding:72px 0}
-  .tgrid{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-20px;padding:6px 20px 14px;scrollbar-width:none}
+  .tgrid{display:flex;justify-content:flex-start;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-20px;padding:6px 20px 14px;scrollbar-width:none}
   .tgrid::-webkit-scrollbar{display:none}
   .theme{flex:0 0 min(300px,80vw);scroll-snap-align:center}
 }
