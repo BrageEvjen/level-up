@@ -23,14 +23,14 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;font-variant-ligatures:none}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 21px/1.4 var(--fp);letter-spacing:.01em;overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17.5px/1.6 var(--ft);overflow-x:hidden}
 img{max-width:100%;display:block}
 a{color:var(--co);text-underline-offset:4px;text-decoration-thickness:2px}
 a:hover{color:var(--coh)}
 :focus-visible{outline:3px solid var(--co);outline-offset:4px}
 h1,h2,h3{font-family:var(--fh);font-weight:400;letter-spacing:.01em;line-height:1;margin:0;text-wrap:balance}
 p{margin:0}
-b,strong{font-weight:400;color:var(--ink)}
+b,strong{font-weight:600;color:var(--ink)}
 .wrap{width:min(var(--w),100% - 40px);margin-inline:auto}
 .skip{position:absolute;left:-999px;top:8px;background:var(--co);color:var(--on);padding:8px 14px;z-index:20}
 .skip:focus{left:12px}
@@ -161,7 +161,7 @@ section{padding:92px 0}
 /* faq */
 .faq{max-width:780px;margin:44px auto 0;padding:0 4px;display:grid;gap:20px}
 details{padding:0 22px}
-summary{cursor:pointer;list-style:none;padding:17px 34px 17px 0;font:400 25px/1.2 var(--fp);position:relative}
+summary{cursor:pointer;list-style:none;padding:17px 34px 17px 0;font:600 18px/1.35 var(--ft);position:relative}
 summary::-webkit-details-marker{display:none}
 summary::after{content:"+";position:absolute;right:2px;top:50%;transform:translateY(-52%);font:400 30px/1 var(--fp);color:var(--co)}
 details[open] summary::after{content:"-"}
@@ -192,6 +192,13 @@ footer a:hover{color:var(--ink)}
 .legal b{color:var(--ink);font-weight:600}
 .legal .box{padding:18px 20px;margin:12px 4px 10px}
 
+/* sentences are in the plain face, as in the app: the pixel face is for titles, numbers and short labels */
+.nav a,.pill,.eyebrow,.strip ul,.theme .lvl,.price .tag,.plan .save,.amount span,.plan h3,.swipe,.notes li{font-family:var(--fp);letter-spacing:.01em}
+.lead{font-size:clamp(18px,1.5vw,20px)}
+.sub{font-size:19px}
+.feat p,.learn p,.cbox p{font-size:18px}
+.fine,.theme p,.plan p,footer{font-size:15.5px;line-height:1.5}
+.feat .eyebrow,.learn .eyebrow,.cbox .eyebrow{font-size:20px}
 @media (max-width:1000px){
   .tgrid{display:flex;justify-content:flex-start;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-20px;padding:6px 26px 14px;scrollbar-width:none}
   .tgrid::-webkit-scrollbar{display:none}
@@ -210,7 +217,7 @@ footer a:hover{color:var(--ink)}
   section{padding:68px 0}
 }
 @media (max-width:640px){
-  body{font-size:20px}
+  body{font-size:16.5px}
   .top .wrap{height:60px}
   .brand{font-size:30px}
   .nav a:not(.btn){display:none}
