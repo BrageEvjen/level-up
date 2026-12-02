@@ -16,8 +16,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/img/icon-180.png">
-<link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/jersey20.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/jersey25.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -26,13 +26,13 @@
 <header class="top">
   <div class="wrap">
     <a class="brand" href="./" aria-label="Level Up, home">
-      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#142219"/><g fill="none" stroke="#3ecf6e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M18 34 32 20 46 34"/><path d="M18 48 32 34 46 48"/></g></svg>
+      <img class="pxl" src="assets/img/icon.svg" alt="" width="32" height="32">
       Level Up
     </a>
     <nav class="nav" aria-label="Main">
       <a href="#how">How it works</a>
       <a href="#features">Features</a>
-      <a href="#themes">Themes</a>
+      <a href="#skins">Skins</a>
       <a href="#faq">Questions</a>
       <a class="btn sm" href="#pricing">Pricing</a>
     </nav>
@@ -54,11 +54,13 @@
       <p class="fine"><b>$1.99 a month or $16.99 a year.</b> Your first 7 days of use are free, with no card needed.</p>
     </div>
     <div class="stage" aria-hidden="true">
-      <div class="phone back" style="--top:#000000"><img src="assets/img/plan.webp" alt="" width="780" height="1688"></div>
-      <div class="phone front" style="--top:#000000"><img src="assets/img/now.webp" alt="" width="780" height="1688"></div>
+      <div class="phone back"><img src="assets/img/plan.webp" alt="" width="780" height="1688"></div>
+      <div class="phone front"><img src="assets/img/now.webp" alt="" width="780" height="1688"></div>
     </div>
   </div>
 </section>
+
+<div class="road" aria-hidden="true"><i class="fl d f1"></i><i class="kn"></i><i class="fl f2"></i><i class="fl f3"></i><i class="fl f4"></i><i class="ca"></i></div>
 
 <div class="strip">
   <div class="wrap">
@@ -67,7 +69,7 @@
       <li>One quest at a time</li>
       <li>XP, streaks and levels</li>
       <li>A boss to beat every week</li>
-      <li>A pixel world to unlock</li>
+      <li>New skins to unlock</li>
     </ul>
   </div>
 </div>
@@ -80,7 +82,7 @@
     <div class="steps">
       <div class="step">
         <h3>Connect your calendar</h3>
-        <p>Sign in and let Level Up read your Google Calendar. Tell the coach in a sentence who you are and when your day starts and ends.</p>
+        <p>Sign in and let Level Up read your Google Calendar. Choose your companion and tell it in a sentence what you want to get better at.</p>
       </div>
       <div class="step">
         <h3>Get today's plan</h3>
@@ -98,7 +100,7 @@
   <div class="wrap">
 
     <div class="feat">
-      <div class="shot"><div class="phone" style="--top:#000000"><img src="assets/img/plan.webp" loading="lazy" width="780" height="1688" alt="The Plan view: a timeline for the day with calendar appointments and quests placed around them."></div></div>
+      <div class="shot"><div class="phone"><img src="assets/img/plan.webp" loading="lazy" width="780" height="1688" alt="The Plan view: a timeline for the day with calendar appointments and quests placed around them."></div></div>
       <div>
         <p class="eyebrow">Day planning</p>
         <h3>A plan built around your real day.</h3>
@@ -112,7 +114,7 @@
     </div>
 
     <div class="feat flip">
-      <div class="shot"><div class="phone" style="--top:#000000"><img src="assets/img/me.webp" loading="lazy" width="780" height="1688" alt="The Me view: level 4, a 12 day streak, 520 XP in total, your companion and what your coach knows about you."></div></div>
+      <div class="shot"><div class="phone"><img src="assets/img/me.webp" loading="lazy" width="780" height="1688" alt="The Me view: level 4, a 12 day streak, 520 XP in total, your companion and what your coach knows about you."></div></div>
       <div>
         <p class="eyebrow">Progress</p>
         <h3>Level up for getting things done.</h3>
@@ -126,7 +128,7 @@
     </div>
 
     <div class="feat">
-      <div class="shot"><div class="phone" style="--top:#000000"><img src="assets/img/achievements.webp" loading="lazy" width="780" height="1688" alt="Achievements: First step, Day won, On a roll and A whole week are unlocked. More are waiting."></div></div>
+      <div class="shot"><div class="phone"><img src="assets/img/achievements.webp" loading="lazy" width="780" height="1688" alt="Achievements: First step, Day won, On a roll and A whole week are unlocked. More are waiting."></div></div>
       <div>
         <p class="eyebrow">Bosses and achievements</p>
         <h3>One boss to beat every week.</h3>
@@ -156,25 +158,44 @@
   </div>
 </section>
 
-<section id="themes" class="themes">
+<section id="skins" class="themes">
   <div class="wrap center">
-    <p class="eyebrow">Themes</p>
-    <h2 class="h2">A new look, earned by levelling up.</h2>
-    <p class="sub">The app starts clean and calm. Reach level 3 and Pixel Kingdom unlocks: a whole new world with its own art, fonts and boss.</p>
+    <p class="eyebrow">Skins</p>
+    <h2 class="h2">New colours, earned by levelling up.</h2>
+    <p class="sub">Level Up is pixel art from the first screen. Everyone starts in Emerald, black and green. Level up and new skins unlock: the same world in new colours.</p>
     <div class="tgrid">
-      <div class="theme t-std">
-        <div class="phone" style="--top:#000000"><img src="assets/img/now.webp" loading="lazy" width="780" height="1688" alt="Level Up in the Standard theme: one quest on a calm dark screen, with the coach's note under it."></div>
-        <h3>Standard</h3>
+      <div class="theme first">
+        <div class="phone"><img src="assets/img/now.webp" loading="lazy" width="780" height="1688" alt="Level Up in the Emerald skin: one quest on a black and green pixel screen, with the companion's note under it."></div>
+        <h3>Emerald</h3>
         <span class="lvl">Where you start</span>
-        <p>Calm and dark, with one quest in front of you.</p>
+        <p>Black and green.</p>
       </div>
-      <div class="theme t-realm">
-        <div class="phone" style="--top:#15111c"><img src="assets/img/kingdom.webp" loading="lazy" width="780" height="1688" alt="Level Up in the Pixel Kingdom theme: a knight walks a night road towards a castle and a red dragon is the weekly boss."></div>
-        <h3>Pixel Kingdom</h3>
+      <div class="theme">
+        <div class="phone"><img src="assets/img/skin-kingdom.webp" loading="lazy" width="780" height="1688" alt="The Kingdom skin: the quest on parchment over night stone, with a gold button."></div>
+        <h3>Kingdom</h3>
         <span class="lvl">Unlocks at level 3</span>
-        <p>A knight walks the road to the castle as your day moves on.</p>
+        <p>Night stone, parchment and gold.</p>
+      </div>
+      <div class="theme">
+        <div class="phone"><img src="assets/img/skin-forge.webp" loading="lazy" width="780" height="1688" alt="The Forge skin: dark brown with an orange button and a red dusk sky over the road."></div>
+        <h3>Forge</h3>
+        <span class="lvl">Unlocks later</span>
+        <p>Firelight: dark brown and orange.</p>
+      </div>
+      <div class="theme">
+        <div class="phone"><img src="assets/img/skin-frost.webp" loading="lazy" width="780" height="1688" alt="The Frost skin: navy with an ice blue button and snow on the road."></div>
+        <h3>Frost</h3>
+        <span class="lvl">Unlocks later</span>
+        <p>A winter night: navy and ice blue.</p>
+      </div>
+      <div class="theme">
+        <div class="phone"><img src="assets/img/skin-daybreak.webp" loading="lazy" width="780" height="1688" alt="The Daybreak skin: cream with a red button and a blue day sky over the road."></div>
+        <h3>Daybreak</h3>
+        <span class="lvl">Unlocks later</span>
+        <p>The light one, with a day sky.</p>
       </div>
     </div>
+    <p class="swipe">Swipe sideways to see all five</p>
   </div>
 </section>
 
@@ -204,7 +225,7 @@
         <li>The AI coach, in chat and in every plan</li>
         <li>Quests, XP, levels and streaks</li>
         <li>Weekly bosses and achievements</li>
-        <li>The Pixel Kingdom theme, unlocked as you level up</li>
+        <li>Every skin, unlocked as you level up</li>
         <li>Cancel any time</li>
       </ul>
       <a class="btn" href="mailto:brage.net@gmail.com?subject=Level%20Up%20early%20access">Get early access</a>
