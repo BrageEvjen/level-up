@@ -129,14 +129,18 @@ section{padding:92px 0}
 
 /* skins */
 .themes{background:var(--bg2);box-shadow:0 -4px 0 0 var(--px),0 4px 0 0 var(--px)}
-.tgrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:34px;margin-top:52px;padding:0 12px}
+.skinrow{display:grid;grid-template-columns:minmax(0,280px) minmax(0,380px);gap:72px;justify-content:center;align-items:center;margin-top:52px;padding:0 12px}
 .theme{display:flex;flex-direction:column;align-items:center;text-align:center}
 .theme .phone{width:100%;margin:12px}
 .theme h3{font-size:30px;margin-top:22px}
 .theme .lvl{display:inline-block;margin-top:10px;padding:4px 10px;font-size:18px;color:var(--dim);background:var(--card);box-shadow:0 -2px 0 0 var(--px),0 2px 0 0 var(--px),-2px 0 0 0 var(--px),2px 0 0 0 var(--px)}
 .theme p{color:var(--mute);margin-top:10px;max-width:16em;font-size:19px;line-height:1.3}
 .theme.first h3{color:var(--co)}
-.swipe{display:none;color:var(--mute);font-size:18px;margin-top:6px}
+/* the skins you have not unlocked are a secret: four locked tiles, no names and no pictures */
+.lkgrid{list-style:none;margin:0;padding:4px;display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.lkgrid li{aspect-ratio:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;color:var(--mute);background:var(--card);box-shadow:var(--fr),inset 0 4px 0 0 var(--hi)}
+.lkgrid b{font:400 34px/1 var(--fh);letter-spacing:.18em;padding-left:.18em}
+.locked p{color:var(--mute);margin-top:26px;font-size:19px;line-height:1.3;text-align:center}
 
 /* pricing */
 .price{max-width:620px;margin:48px auto 0;background:var(--quest);box-shadow:var(--frg),inset 0 4px 0 0 #25342b,inset 0 -4px 0 0 var(--lo);padding:40px 38px;text-align:left}
@@ -193,20 +197,20 @@ footer a:hover{color:var(--ink)}
 .legal .box{padding:18px 20px;margin:12px 4px 10px}
 
 /* sentences are in the plain face, as in the app: the pixel face is for titles, numbers and short labels */
-.nav a,.pill,.eyebrow,.strip ul,.theme .lvl,.price .tag,.plan .save,.amount span,.plan h3,.swipe,.notes li{font-family:var(--fp);letter-spacing:.01em}
+.nav a,.pill,.eyebrow,.strip ul,.theme .lvl,.price .tag,.plan .save,.amount span,.plan h3,.notes li{font-family:var(--fp);letter-spacing:.01em}
 .lead{font-size:clamp(18px,1.5vw,20px)}
 .sub{font-size:19px}
 .feat p,.learn p,.cbox p{font-size:18px}
-.fine,.theme p,.plan p,footer{font-size:15.5px;line-height:1.5}
+.fine,.theme p,.locked p,.plan p,footer{font-size:15.5px;line-height:1.5}
 .feat .eyebrow,.learn .eyebrow,.cbox .eyebrow{font-size:20px}
 @media (max-width:1000px){
-  .tgrid{display:flex;justify-content:flex-start;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-20px;padding:6px 26px 14px;scrollbar-width:none}
-  .tgrid::-webkit-scrollbar{display:none}
-  .theme{flex:0 0 min(250px,68vw);scroll-snap-align:center}
-  .swipe{display:block}
+  .skinrow{grid-template-columns:minmax(0,240px) minmax(0,300px);gap:44px}
 }
 @media (max-width:900px){
   .hero{padding-top:44px}
+  .skinrow{grid-template-columns:1fr;gap:36px}
+  .skinrow .theme{width:min(250px,68vw);margin-inline:auto}
+  .locked{width:min(300px,80vw);margin-inline:auto}
   .hero .wrap{grid-template-columns:1fr;gap:36px}
   .stage .back{right:calc(50% - 215px)}
   .stage .front{transform:translateX(-30px)}
